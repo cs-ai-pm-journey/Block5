@@ -1,0 +1,13 @@
+id,type,description
+1,bug,The login button on the mobile app is greyed out even when I type my password. I'm on iOS 16.
+2,feature,It would be great if we could export the monthly reports to PDF, not just CSV. My boss hates Excel.
+3,complaint,The system is slow today.
+4,bug,I tried to upload my profile picture (JPG, 2MB) and it gave me a 500 Server Error.
+5,feature,Can we add a dark mode? My eyes hurt at night.
+6,bug,The 'Forgot Password' email never arrives. I checked spam.
+7,complaint,Why did you change the dashboard layout? I can't find anything anymore.
+8,feature,We need a way to bulk-archive old projects. Doing it one by one takes forever.
+9,bug,The API returns a 404 when I request /v1/users/me but my token is valid.
+10,feature,I want to be able to sign in with Google.
+11,bug,The search bar overlaps the navigation menu on my iPad Pro (landscape mode).
+12,complaint,This tool is too expensive for what it does.
